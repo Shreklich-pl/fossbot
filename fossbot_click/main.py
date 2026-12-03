@@ -70,14 +70,14 @@ class ClickControlNode(Node):
 
     def stop(self):
         self.moving = False
-        self.pub.publish(Twist())   # jawne zero - robot sam sie nie zatrzyma
+        self.pub.publish(Twist()) 
 
     def on_timer(self):
         if self.moving:
             if time.monotonic() >= self.move_until:
                 self.stop()
             else:
-                self.pub.publish(self.cmd)   # cykliczna publikacja podczas ruchu
+                self.pub.publish(self.cmd) 
         self.draw()
         key = cv2.waitKey(1) & 0xFF
         if key in (ord('s'), ord(' ')):
