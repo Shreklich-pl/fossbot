@@ -18,7 +18,7 @@ setup(
     license='MIT',
     entry_points={
         'console_scripts': [
-            'click_control_node = fossbot_click.click_control_node:main',
+            'main = fossbot_click.main:main',
         ],
     },
 )
