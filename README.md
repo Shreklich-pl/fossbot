@@ -1,1 +1,1 @@
-# fossbot
+# fossbot- Michal Dlugosz
