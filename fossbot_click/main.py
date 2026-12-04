@@ -44,7 +44,7 @@ class ClickControlNode(Node):
         frame = image_to_bgr(msg)
         self.frame = frame
 
-    # ---------- sterowanie ----------
+    # sterowanie
     def on_mouse(self, event, x, y, flags, param):
         if event == cv2.EVENT_RBUTTONDOWN:
             self.stop()
@@ -86,7 +86,7 @@ class ClickControlNode(Node):
             self.stop()
             rclpy.shutdown()
 
-    # ---------- GUI ----------
+    # GUI
     def draw(self):
         if self.frame is None:
             canvas = np.zeros((480, 640, 3), np.uint8)
